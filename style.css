@@ -1,0 +1,91 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #a9bfcf; 
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  padding: 24px;
+}
+
+.container {
+  max-width: 660px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px; 
+}
+
+.banner {
+  background-color: #fafac8; 
+  border: 1.5px solid #b8b860; 
+  padding: 14px 18px;
+}
+
+.name {
+  font-weight: bold;
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #000;
+}
+
+#item-list {
+  padding-left: 22px; 
+  color: #000;
+  line-height: 1.65;
+}
+
+#item-list li {
+  margin-bottom: 1px;
+  font-size: 14px;
+}
+
+.input-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.input-row label {
+  font-size: 14px;
+  color: #000;
+  white-space: nowrap;
+}
+
+.input-row input {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 14px;
+  padding: 3px 6px;
+  border: 1px solid #888;
+  background-color: #fff;
+  color: #333;
+  width: 210px;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+}
+
+.button-row button {
+  flex: 1;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 13px;
+  line-height: 1.5;
+  text-align: center;
+  padding: 12px 8px;
+  background-color: #d4d4d4; 
+  border: 1px solid #aaa;
+  cursor: pointer;
+  color: #000;
+}
+
+.button-row button:hover {
+  background-color: #c0c0c0;
+}
+
+.button-row button:active {
+  background-color: #adadad;
+}
